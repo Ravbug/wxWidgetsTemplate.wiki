@@ -18,4 +18,4 @@ Follow these instructions if you downloaded a fresh copy of the project, or you 
 5. (optional) set up your IDE's compile and run commands. [Geany](https://www.geany.org) is a nice lightweight linux IDE.
 
 ## Additional help
-See the official wxWidgets installation help page here: [https://wiki.wxwidgets.org/Install#Linux](https://wiki.wxwidgets.org/Install#Linux)
+See the official wxWidgets installation help page here: [https://wiki.wxwidgets.org/Install#Linux](https://wiki.wxwidgets.org/Install)
