@@ -17,5 +17,7 @@ Follow these instructions if you downloaded a fresh copy of the project, or you 
    - The executable will be located in `wxWidgets/build/linux/app`.
 5. (optional) set up your IDE's compile and run commands. [Geany](https://www.geany.org) is a nice lightweight linux IDE.
 
+Additional Linux setup guide: [https://wiki.wxwidgets.org/Compiling_and_getting_started](https://wiki.wxwidgets.org/Compiling_and_getting_started)
+
 ## Additional help
 See the official wxWidgets installation help page here: [https://wiki.wxwidgets.org/Install#Linux](https://wiki.wxwidgets.org/Install)
