@@ -22,4 +22,4 @@ Follow these instructions if you downloaded a fresh copy of the project, or you 
 Additional Linux setup guide: [https://wiki.wxwidgets.org/Compiling_and_getting_started](https://wiki.wxwidgets.org/Compiling_and_getting_started)
 
 ## Additional help
-See the official wxWidgets installation help page here: [https://wiki.wxwidgets.org/Install#Linux](https://wiki.wxwidgets.org/Install)
+See the official wxWidgets installation help page here: [https://wiki.wxwidgets.org/Install](https://wiki.wxwidgets.org/Install)
