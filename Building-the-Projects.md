@@ -1,5 +1,7 @@
 Follow these instructions if you downloaded a fresh copy of the project, or you changed the wxWidgets version. These instructions show you how to compile the projects so you can start using them.
 
+**If the builds refuse to work, even though you followed all the instructions, then install a fresh copy of wxWidgets** See this page for how to change the wxWidgets folder.
+
 ## macOS
 1. Open wxTemplate.xcodeproj in Xcode and press Build (cmd + b). If the build is unsuccessful, open the wxcocoa.xcproj in `wxWidgets/build/osx/`, build that, and then build the template project.
 
