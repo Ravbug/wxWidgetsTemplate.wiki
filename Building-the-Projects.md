@@ -3,13 +3,16 @@ Follow these instructions if you downloaded a fresh copy of the project, or you 
 **If the builds refuse to work, even though you followed all the instructions, then install a fresh copy of wxWidgets.** See [this wiki page](https://github.com/Ravbug/wxWidgetsTemplate/wiki/Updating-or-Resetting-wxWidgets) for instructions.
 
 ## macOS
-1. Open wxTemplate.xcodeproj in Xcode and press Build (cmd + b). If the build is unsuccessful, open the wxcocoa.xcproj in `wxWidgets/build/osx/`, build that, and then build the template project.
+1. Open wxTemplate.xcodeproj in Xcode.
+2. Select `AppStatic` or `AppDynamic` from the target selector.
+3. Press Build (cmd + b). Everything will compile in one step. 
 
 ## Windows
 1. Open `wxWidgets\build\msw\` and find the SLN that most closely matches your Visual Studio version. For example, open `wx_vc15.sln` if you are using Visual Studio 2015 or later.
-2. Select the configuration (example: `Debug x86`), and press `Build -> Build Solution` (ctrl + shift + B). Repeat this for each configuration you want to use. I recommend compiling Debug and Release for x64 at the very least.
+2. Select the configuration (example: `Debug x86`), and press `Build -> Build Solution` (ctrl + shift + B). 
+3. Repeat step 2 for each configuration you want to use. I recommend compiling Debug and Release for x64 at the very least.
    - Alternatively, to build all the possible configurations, go to Build → Batch Build, Select All, and press Build, 
-3. In the template root folder, open `wxTemplateWin.sln` in the template root, select your configuration, and build.
+4. In the template root folder, open `wxTemplateWin.sln` in the template root, select your configuration, and build.
 
 ## Linux
 1. Ensure you have the required libraries. If you do not have them, the setup will fail (but it will tell you which one you are missing)
