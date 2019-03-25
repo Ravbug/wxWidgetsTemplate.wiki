@@ -1,6 +1,6 @@
 Follow these instructions if you downloaded a fresh copy of the project, or you changed the wxWidgets version. These instructions show you how to compile the projects so you can start using them.
 
-**If the builds refuse to work, even though you followed all the instructions, then install a fresh copy of wxWidgets.** See [this wiki page](https://github.com/Ravbug/wxWidgetsTemplate/wiki/Updating-or-Resetting-wxWidgets) for instructions.
+**If the builds refuse to work, even though you followed all the instructions, then install a fresh copy of wxWidgets to the project folder.** See [this wiki page](https://github.com/Ravbug/wxWidgetsTemplate/wiki/Updating-or-Resetting-wxWidgets) for instructions.
 
 ## macOS
 1. Open wxTemplate.xcodeproj in Xcode.
