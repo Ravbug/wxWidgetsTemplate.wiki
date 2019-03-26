@@ -16,6 +16,7 @@ Follow these instructions if you downloaded a fresh copy of the project, or you 
 
 ## Linux
 1. Ensure you have the required libraries. If you do not have them, the setup will fail (but it will tell you which one you are missing)
+   - If you install a library and the setup still fails, try installing the `devel` version of the package. 
 2. Open a shell window in the template folder root. 
 3. Run `./setup-linux.sh`. You will be prompted for your administrator password at least once.
 4. Run `./compile-linux.sh` (add `-r` flag to run the program automatically if the compile succeeds)
