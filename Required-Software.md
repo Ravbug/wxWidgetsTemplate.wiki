@@ -11,3 +11,5 @@ To use this project, you need the following software and components. The project
 1. Newest version of g++ compiler
 2. GTK 3 dev packages
 3. wxWidgets dependency libraries.
+
+I have tested this template project on macOS 10.14, Windows 10, Fedora Linux 30, and Debian, using 64-bit computers. 
