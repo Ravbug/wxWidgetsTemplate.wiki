@@ -12,7 +12,7 @@ Follow these instructions if you downloaded a fresh copy of the project, or you 
 2. Select the configuration (example: `Debug x86`), and press `Build -> Build Solution` (ctrl + shift + B). 
 3. Repeat step 2 for each configuration you want to use. I recommend compiling Debug and Release for x64 at the very least.
    - Alternatively, to build all the possible configurations, go to Build → Batch Build, Select All, and press Build, 
-4. In the template root folder, open `wxTemplateWin.sln` in the template root, select your configuration, and build.
+4. In the template root folder, open `windows.sln` in the template root, select your configuration, and build.
 
 ## Linux
 1. Ensure you have the required libraries. If you do not have them, the setup will fail (but it will tell you which one you are missing)
