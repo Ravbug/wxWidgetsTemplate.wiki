@@ -17,7 +17,7 @@ Removing compiled library data:
 Removing compiled app data:
 1. Run `make clean`
 
-Uninstalling wxWidgets:
-1. Information coming soon.
+Removing compiled library data:
+1. Run `make clean-library`
 
 Once you follow these steps, you can delete the template project folder.
