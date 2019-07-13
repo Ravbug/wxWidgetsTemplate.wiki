@@ -16,7 +16,7 @@ Follow these instructions if you downloaded a fresh copy of the project, or you 
 
 ## Linux
 1. Ensure you have the required libraries. If you do not have them, the setup will fail (but it will tell you which one you are missing)
-   - If you install a library and the setup still fails, try installing the `devel` version of the package. 
+   - If you install a library and the setup still fails, try installing the development version of the package. 
 2. Open a shell window in the template folder root. 
 3. Run `./setup-linux.sh`. You will be prompted for your administrator password at least once.
 4. Run `make` or `./compile-linux.sh` for some pre-set make flags. The object files and the executable will be located inside `linux-build/` which is created when you compile for the first time.
