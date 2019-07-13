@@ -13,6 +13,6 @@
 Information coming soon
 
 ### Linux
-1. Open `compile-linux.sh` in a plain-text editor
-2. On line 3, set `name=` to a new name of your choosing
-3. If you have already compiled the app with the old name, navigate to `wxWidgets/build/linux` and delete the `app` folder.
+1. Open `makefile` in a plain-text editor
+2. On line 3, set `target =` to a new name of your choosing
+3. Run `make clean && make` to rebuild the app with the new name, or delete the executable in `linux-build/` and run `make` to partial rebuild with the new name.
