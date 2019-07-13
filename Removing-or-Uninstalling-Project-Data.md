@@ -5,9 +5,19 @@ Follow these instructions to remove compiled and other generated data these proj
 2. Press `Product -> Clean Build Folder` (or press Command+Shift+K)
 
 ## Windows
-Information coming soon.
+Removing compiled app data:
+1. In Visual Studio, Press the `Build -> Clean Solution` menus, or right click your solution in the solution explorer and press `Clean Solution`.
+
+Removing compiled library data:
+1. Open `wxWidgets\build\msw\` and open the SLN that you used to build the library, when following the steps [here](https://github.com/Ravbug/wxWidgetsTemplate/wiki/Building-the-Projects).
+2. In Visual Studio, Press the `Build -> Clean Solution` menus.
+![Location of the Clean Solution menu](https://i.imgur.com/wmKX25z.png)
 
 ## Linux
-Information coming soon.
+Removing compiled app data:
+1. Run `make clean`
+
+Uninstalling wxWidgets:
+1. Information coming soon.
 
 Once you follow these steps, you can delete the template project folder.
