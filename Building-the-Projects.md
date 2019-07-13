@@ -19,7 +19,8 @@ Follow these instructions if you downloaded a fresh copy of the project, or you 
    - If you install a library and the setup still fails, try installing the development version of the package. 
 2. Open a shell window in the template folder root. 
 3. Run `./setup-linux.sh`. You will be prompted for your administrator password at least once.
-4. Run `make` or `./compile-linux.sh` for some pre-set make flags. The object files and the executable will be located inside `linux-build/` which is created when you compile for the first time.
+4. Run `make`. The object files and the executable will be located inside `linux-build/` which is created when you compile for the first time.
+5. Run `make run` to launch the sample.
 
 Additional Linux setup guide: [https://wiki.wxwidgets.org/Compiling_and_getting_started](https://wiki.wxwidgets.org/Compiling_and_getting_started)
 
