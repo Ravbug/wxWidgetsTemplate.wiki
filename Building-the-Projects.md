@@ -15,12 +15,14 @@ Follow these instructions if you downloaded a fresh copy of the project, or you 
 4. In the template root folder, open `windows.sln` in the template root, select your configuration, and build (or build and run).
 
 ## Linux
-1. Ensure you have the required libraries. If you do not have them, the setup will fail (but it will tell you which one you are missing)
-   - If you install a library and the setup still fails, try installing the development version of the package. 
+1. Ensure you have the required dependencies. If you do not have them, the setup will fail (but it will tell you which one you are missing). Commonly missing packages:
+   - autoconf
+   - g++
+   - gtk3 dev
+   - make
+   - If you install a library but the setup still fails, try installing the development version of the package. 
 2. Open a shell window in the template folder root. 
-3. Run `./setup-linux.sh`. You will be prompted for your administrator password at least once.
-4. Run `make`. The object files and the executable will be located inside `linux-build/` which is created when you compile for the first time.
-5. Run `make run` to launch the sample.
+3. Run `make run`. This will compile the library, the sample, and launch it. The object files and the executable will be located inside `linux-build/` which is created when you compile for the first time. The library files will be located inside `wxWidgets/build/linux`.
 
 Additional Linux setup guide: [https://wiki.wxwidgets.org/Compiling_and_getting_started](https://wiki.wxwidgets.org/Compiling_and_getting_started)
 
