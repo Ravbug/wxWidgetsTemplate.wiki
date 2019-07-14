@@ -3,7 +3,7 @@
 1. Select either the Dynamic or Static app scheme from the scheme selector.
 2. Select `Product -> Scheme -> Edit Scheme` menus.
 3. Select `Release` from the Build Configuration dropdown, then press Close.
-![release build configuration](https://i.imgur.com/DQ5IqSE.png)
+![release build configuration](https://i.imgur.com/jpt2RTU.png)
 4. By default wxWidgets' build architecture is set to a deprecated version (i386) and will not compile correctly on release mode. Follow the steps below to fix this:
    - Open `wxcocoa.xcodeproj` using the left sidebar
    - Select the Target your app scheme is using
