@@ -14,10 +14,8 @@ Removing compiled library data:
 ![Location of the Clean Solution menu](https://i.imgur.com/wmKX25z.png)
 
 ## Linux
-Removing compiled app data:
-1. Run `make clean`
+Removing compiled app data: `make clean`
 
-Removing compiled library data:
-1. Run `make clean-library`
+Removing compiled library data: `make clean-library`
 
-Once you follow these steps, you can delete the template project folder.
+Remove both at the same time: `make clean-all`
