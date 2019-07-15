@@ -33,4 +33,5 @@
 3. The x86 build is located inside `Release/`, and the x64 build is located inside `x64/Release`. You should only need to distribute the .exe files.
 
 # Linux
-Information coming soon
+**For testing and Distribution**
+1. Run `make clean && make release`. The resulting executable is located in `linux-build/`.
