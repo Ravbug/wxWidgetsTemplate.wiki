@@ -15,7 +15,7 @@
 ![showing the right click menu to access project properties](https://i.imgur.com/djAocDN.png)
 3. Change the `Configuration` and `Platform` combo boxes to `All Configurations` and `All Platforms` respectively
 3. Under `Configuration Properties > General`, Find the field titled `Target Name`. Change the value to the new name of your executable.
-![showing the location of the Target Name field](https://i.imgur.com/WeN3yRe.png)
+![showing the location of the Target Name field](https://i.imgur.com/XzZvQzA.png)
 4. Press `Build -> Rebuild Solution`. Your old app will be replaced by the new one with the new name. 
 
 ### Linux
