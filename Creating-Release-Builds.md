@@ -21,7 +21,16 @@
 6. (Optional) In the archives dialog, delete the archive (Right click -> `Delete Archive`)
 
 # Windows
-Information coming soon
+**For Testing**
+1. Select `Release` for your current Platform from the dropdown in the main menu.
+![Release mode dropdown](https://i.imgur.com/TkJiLLp.png)
+2. Run the release build in the debugger using the green triangle button. Note that debugging release-mode builds is more difficult than debug-mode builds.
+
+**For Distribution**
+1. Go to `Build -> Batch Build`
+2. Check the boxes next to Release Win32 and Release x64 and press `Rebuild`
+![Batch Build dialog](https://i.imgur.com/M2mGH9K.png)
+3. The x86 build is located inside `Release/`, and the x64 build is located inside `x64/Release`. You should only need to distribute the .exe files.
 
 # Linux
 Information coming soon
