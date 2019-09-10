@@ -10,7 +10,7 @@ If you do not want to store wxWidgets within your repository, simply delete the 
 5. Select `mac` (top level item) in the left sidebar. Press the Build Settings tab, then scroll to the bottom of the page. 
 6. Select the `WXROOT` row, then change the path to where wxWidgets is located on your Mac.
 ![Xcode Build Settings screenshot](https://i.imgur.com/GksOh9d.png)
-7. Select your Dynamic or Static target. Open the General tab, then press the `+` under `Embedded Binaries`. Select `libwx_osx_cocoa.dylib` from the dropdown menu.
+7. Select your Dynamic or Static target. Open the General tab, then press the `+` under `Embedded Binaries`. Select `libwx_osx_cocoa.dylib` from the dropdown menu. If you are compiling both dynamic and static, do this for both targets.
 ![Embedded binaries selection](https://i.imgur.com/duGOSqp.png)
 8. Compile and run both the Static and Dynamic configurations for your app. They should compile successfully now.
 
