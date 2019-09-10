@@ -12,7 +12,9 @@ If you do not want to store wxWidgets within your repository, simply delete the 
 ![Xcode Build Settings screenshot](https://i.imgur.com/GksOh9d.png)
 7. Select your Dynamic or Static target. Open the General tab, then press the `+` under `Embedded Binaries`. Select `libwx_osx_cocoa.dylib` from the dropdown menu. If you are compiling both dynamic and static, do this for both targets.
 ![Embedded binaries selection](https://i.imgur.com/duGOSqp.png)
-8. Compile and run both the Static and Dynamic configurations for your app. They should compile successfully now.
+8. Under Linked Frameworks and Libraries, press the `+` button, then select `libwx_osx_cocoa_static.a` from the dropdown. Repeat this for both Static and Dynamic targets
+![Linked libraries](https://i.imgur.com/yRhnhcY.png)
+9. Compile and run both the Static and Dynamic configurations for your app. They should compile successfully now.
 
 # Windows
 Information coming soon.
