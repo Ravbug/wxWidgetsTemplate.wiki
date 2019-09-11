@@ -9,7 +9,7 @@ You can get a copy of this template to use in your own app, in a few different w
 2. Git clone, and delete the `.git` folder
 3. Fork this repository (if you want to keep up with updates to this template)
 
-Either of these works methods work. However, **do not use GitHub's create from template feature!** Doing so will break all of the permissions on all of the scripts, leading to massive headache later.
+Any of these works methods work. However, **do not use GitHub's create from template feature!** Doing so will break all of the permissions on all of the scripts, leading to massive headache later.
 
 Once you have your copy of the repository, delete `README.md`, or update it with your information. 
 
