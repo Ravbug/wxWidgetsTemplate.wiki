@@ -1,7 +1,7 @@
 Now that you've decided that you want to use this template, follow these instructions to get started using this template for your code.
 
 ## 1) Install the required software
-The required software can be found [here](https://github.com/Ravbug/wxWidgetsTemplate/wiki/Required-Software). You do not need to use wxFormBuilder, but using it is often much easier than hand-writing the GUI description code. 
+The required software can be found [here](https://github.com/Ravbug/wxWidgetsTemplate/wiki/Required-Software). You do not need to use wxFormBuilder to use this template, but using it is often much easier than hand-writing the GUI description code. Later steps in this guide use wxFormBuilder.
 
 ## 2) Download and set up the repository
 You can get a copy of this template to use in your own app, in a few different ways:
