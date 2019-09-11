@@ -45,4 +45,4 @@ WXROOT := new/path/to/wxWidgets
 # change it to the path where wxWidgets is located
 WXROOT=new/path/to/wxWidgets
 ```
-5. Save changes to `setup-linux.sh`, then run `make clean && make run` to build and run the app. If you get a compiler or linker error, your path is incorrect. Check the path and then rerun the command.
+5. Save changes to `setup-linux.sh`, then run `make clean-all && make run` to build and run the app. If you get a compiler or linker error, your path is incorrect. Check the path and then rerun the command.
