@@ -1,5 +1,8 @@
 To use this project, you need the following software and components. The project will not compile without them.
 
+## All Platforms
+1. [wxFormBuilder](https://github.com/wxFormBuilder/wxFormBuilder), a visual RAD for wxWidgets GUI design
+
 ## Mac OS
 1. Xcode 9.3 or newer (Older versions are not guaranteed to work)
 
