@@ -22,6 +22,7 @@ If you do not want to store wxWidgets within your repository, simply delete the 
 ![accessing project propeties](https://i.imgur.com/MW2rqpK.png)
 3. Set the Configuration to `All Configurations` and Platform to `All Platforms` (top of the popup window)
 4. Navigate to `C/C++ -> General` in the dialog sidebar, then edit `Additional Include Directories`. Change the two items so that they point to `your wxWidgets\include\msvc\` and `your wxWidgets\include\`
+![Include path configuration](https://i.imgur.com/5wm7s46.png)
 5. Change `Platform` to `Win32`. Then navigate to `Linker -> General` and edit `Additional Library Directories`. Change the one item to `your wxWidgets\lib\vc_lib`
 ![32 bit library configuration](https://i.imgur.com/fBZKywe.png)
 6. Change `Platform` to `x64`. Then navigate to `Linker -> General` and edit `Additional Library Directories`. Change the one item to `your wxWidgets\lib\vc_x64_lib`
