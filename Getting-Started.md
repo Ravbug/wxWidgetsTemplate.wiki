@@ -1,4 +1,4 @@
-Now that you've tried out the sample and decided that you want to use this template, follow these instructions to get started integrating your code.
+Now that you've decided that you want to use this template, follow these instructions to get started using this template for your code.
 
 ## 1) Install the required software
 The required software can be found [here](https://github.com/Ravbug/wxWidgetsTemplate/wiki/Required-Software). You do not need to use wxFormBuilder, but using it is often much easier than hand-writing the GUI description code. 
