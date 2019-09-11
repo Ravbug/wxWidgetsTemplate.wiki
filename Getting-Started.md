@@ -75,7 +75,7 @@ You are not constrained to using the files this repo provides. You can use any e
 1. **Do not** hand-edit `interface.h` or `interface.cpp`. I already mentioned this, and you might feel the urge to, but don't do it! If wxFormBuilder does not expose a setting you need, you can hand-enter that change into the derived class's constructor, in `interface_derived.cpp`.
 2. The Linux build tool automatically compiles all of the source files present in the `source` folder. If you do not want the contents of a file included on Linux, exclude it by simply surround the file's contents with:
 ```cpp
-#if defined __linux__
+#if !defined __linux__
 //your code in here
 #endif
 ```
