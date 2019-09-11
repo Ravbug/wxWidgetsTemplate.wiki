@@ -31,4 +31,18 @@ If you do not want to store wxWidgets within your repository, simply delete the 
 8. Go back to `windows.sln`. Build all the Platform and Configuration combinations (Debug and Release for x64 and Win32). They should all work. If you get a compile error, the path you entered in step 4 is incorrect. If you get a linker error, the path you entered in step 6 or 7 is incorrect. 
 
 # Linux
-Information coning soon.
+1. Open `makefile`
+2. Change `WXROOT` on line 3 to the full path to your wxWidgets folder
+```make
+# flags needed to build the target (compiler, target name, and compiler flags)
+CC = g++
+WXROOT := new/path/to/wxWidgets
+```
+3. Save changes to `makefile`, then open `setup-linux.sh`
+4. Change WXROOT on line 6 to the full path to your wxWidgets folder (same as what you entered in the makefile)
+```sh
+# Modify this variable if wxWidgets is not located in this repository
+# change it to the path where wxWidgets is located
+WXROOT=new/path/to/wxWidgets
+```
+5. Save changes to `setup-linux.sh`, then run `make clean && make run` to build and run the app. If you get a compiler or linker error, your path is incorrect. Check the path and then rerun the command.
