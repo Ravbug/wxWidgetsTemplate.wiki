@@ -17,18 +17,20 @@ If you do not want to store wxWidgets within your repository, simply delete the 
 9. Compile and run both the Static and Dynamic configurations for your app. They should compile successfully now.
 
 # Windows
-1. Open `windows.sln` in the template repository root.
-2. In the Solution Explorer, select the `windows` project, then go to `Project->Properties`
-![accessing project propeties](https://i.imgur.com/MW2rqpK.png)
-3. Set the Configuration to `All Configurations` and Platform to `All Platforms` (top of the popup window)
-4. Navigate to `C/C++ -> General` in the dialog sidebar, then edit `Additional Include Directories`. Change the two items so that they point to `your wxWidgets\include\msvc\` and `your wxWidgets\include\`
+1. Using a text editor (NOT Visual Studio), open `windows.sln` in the template repository root.
+2. Using Find and Replace, replace all instances of `wxWidgets\build\msw\` with `your_path\to\wxWidgets\build\msw\`
+3. Save changes to `windows.sln`, then open it with Visual Studio. If the project list in the Solution Explorer lists unavailable projects, check that the paths you replaced are correct.
+4. In the Solution Explorer, select the `_app` project, then go to `Project->Properties`
+![accessing project propeties](https://i.imgur.com/olbcvIC.png)
+5. Set the Configuration to `All Configurations` and Platform to `All Platforms` (top of the popup window)
+6. Navigate to `C/C++ -> General` in the dialog sidebar, then edit `Additional Include Directories`. Change the two items so that they point to `your wxWidgets\include\msvc\` and `your wxWidgets\include\`
 ![Include path configuration](https://i.imgur.com/5wm7s46.png)
-5. Change `Platform` to `Win32`. Then navigate to `Linker -> General` and edit `Additional Library Directories`. Change the one item to `your wxWidgets\lib\vc_lib`
+7. Change `Platform` to `Win32`. Then navigate to `Linker -> General` and edit `Additional Library Directories`. Change the one item to `your wxWidgets\lib\vc_lib`
 ![32 bit library configuration](https://i.imgur.com/fBZKywe.png)
-6. Change `Platform` to `x64`. Then navigate to `Linker -> General` and edit `Additional Library Directories`. Change the one item to `your wxWidgets\lib\vc_x64_lib`
+8. Change `Platform` to `x64`. Then navigate to `Linker -> General` and edit `Additional Library Directories`. Change the one item to `your wxWidgets\lib\vc_x64_lib`
 ![64 bit library configuration](https://i.imgur.com/8bDOYyu.png)
-7. Follow the instructions on [Building the Projects](https://github.com/Ravbug/wxWidgetsTemplate/wiki/Building-the-Projects).
-8. Go back to `windows.sln`. Build all the Platform and Configuration combinations (Debug and Release for x64 and Win32). They should all work. If you get a compile error, the path you entered in step 4 is incorrect. If you get a linker error, the path you entered in step 6 or 7 is incorrect. 
+9. Follow the instructions on [Building the Projects](https://github.com/Ravbug/wxWidgetsTemplate/wiki/Building-the-Projects).
+10. Go back to `windows.sln`. Build all the Platform and Configuration combinations (Debug and Release for x64 and Win32). They should all work. If you get a compile error, the path you entered in step 4 is incorrect. If you get a linker error, the path you entered in step 6 or 7 is incorrect. 
 
 # Linux
 1. Open `makefile`
