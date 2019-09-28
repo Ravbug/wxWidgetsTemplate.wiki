@@ -20,8 +20,8 @@ If you do not want to store wxWidgets within your repository, simply delete the 
 1. Using a text editor (NOT Visual Studio), open `windows.sln` in the template repository root.
 2. Using Find and Replace, replace all instances of `wxWidgets\build\msw\` with `your_path\to\wxWidgets\build\msw\`
 3. Save changes to `windows.sln`, then open it with Visual Studio. If the project list in the Solution Explorer lists unavailable projects, check that the paths you replaced are correct.
-4. In the Solution Explorer, select the `_app` project, then go to `Project->Properties`
-![accessing project propeties](https://i.imgur.com/olbcvIC.png)
+4. In the Solution Explorer, select the `application` project, then go to `Project->Properties`
+![accessing project propeties](https://i.imgur.com/i9j8Xzv.png)
 5. Set the Configuration to `All Configurations` and Platform to `All Platforms` (top of the popup window)
 6. Navigate to `C/C++ -> General` in the dialog sidebar, then edit `Additional Include Directories`. Change the two items so that they point to `your wxWidgets\include\msvc\` and `your wxWidgets\include\`
 ![Include path configuration](https://i.imgur.com/5wm7s46.png)
