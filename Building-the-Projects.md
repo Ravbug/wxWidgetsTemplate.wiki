@@ -8,6 +8,11 @@ Follow these instructions if you downloaded a fresh copy of the project, or you 
 3. Press Build (cmd + b). Everything will compile in one step. 
 
 ## Windows
+### Current instructions
+1. Open `windows.sln` in Visual Studio.
+2. Select the configuration that you want to build
+3. Press the green compile and run button, or go to `Build -> Build Solution`
+### Legacy instructions (pre 9/27/19)
 1. Open `wxWidgets\build\msw\` and find the SLN that most closely matches your Visual Studio version. For example, open `wx_vc15.sln` if you are using Visual Studio 2015 or later.
 2. Select the configuration (example: `Debug x86`), and press `Build -> Build Solution` (ctrl + shift + B). 
 3. Repeat step 2 for each configuration you want to use. I recommend compiling Debug and Release for x64 at the very least.
