@@ -4,10 +4,10 @@ To use this project, you need the following software and components. The project
 1. [wxFormBuilder](https://github.com/wxFormBuilder/wxFormBuilder), a visual RAD for wxWidgets GUI design
 
 ## Mac OS
-1. Xcode 9.3 or newer (Older versions are not guaranteed to work)
+1. [Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12) 9.3 or newer (Older versions are not guaranteed to work)
 
 ## Windows
-1. Microsoft Visual Studio 2019 or later (older versions are not guaranteed to work)
+1. [Microsoft Visual Studio](https://visualstudio.microsoft.com/) 2019 or later (older versions are not guaranteed to work)
 2. Desktop Development C++ component for Visual Studio
 
 ## Linux
