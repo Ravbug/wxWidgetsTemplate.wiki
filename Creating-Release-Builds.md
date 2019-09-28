@@ -23,7 +23,9 @@
 # Windows
 **For Testing**
 1. Select `Release` for your current Platform from the dropdown in the main menu.
-![Release mode dropdown](https://i.imgur.com/TkJiLLp.png)
+
+![Release mode dropdown](https://i.imgur.com/B3XigXH.png)
+
 2. Run the release build in the debugger using the green triangle button. Note that debugging release-mode builds is more difficult than debug-mode builds.
 
 **For Distribution**
