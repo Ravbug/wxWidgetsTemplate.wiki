@@ -12,13 +12,19 @@
 5. Build and Run your app. 
 
 **For Distribution:**
-1. Follow Step 4 above (unless you have already done it)
-2. Press `Product -> Archive` menus. This will create a special release build, open the Archives window, and select the archive automatically.
-3. In the Archives window right sidebar, press `Distribute Content`. Select `Build Products` on the popup dialog, then press Next.
+1. Select either the Dynamic or Static app scheme from the scheme selector.
+2. Follow Step 4 above (unless you have already done it)
+3. Press `Product -> Archive` menus. This will create a special release build, open the Archives window, and select the archive automatically.
+4. In the Archives window right sidebar, press `Distribute Content`. Select `Build Products` on the popup dialog, then press Next.
 ![Xcode archives dialog](https://i.imgur.com/eAJQM6D.png)
-4. Choose a location to write the archive, and a name for the archive. 
-5. Open the folder which Xcode wrote, in the location where you told it to, and expand the `Products/Applications` Folder. Your release built application is located inside there. If you have no external libraries, you do not need the other folders it creates.
-6. (Optional) In the archives dialog, delete the archive (Right click -> `Delete Archive`)
+5. Choose a location to write the archive, and a name for the archive. 
+6. Open the folder which Xcode wrote, in the location where you told it to, and expand the `Products/Applications` Folder. Your release built application is located inside there. If you have no external libraries, you do not need the other folders it creates.
+7. (**Dynamic only**) If you built with the dynamic target, you need to place the dynamic library in the correct location. 
+   - Expand the frameworks folder and locate the dynamic library. Copy it.
+   - Right click your app and press `Show Package Contents`
+   - Open the `Contents` folder and create a new folder inside named `Frameworks` 
+   - Paste the copied dynamic library into the `Frameworks` folder
+8. (Optional) In the archives dialog, delete the archive (Right click -> `Delete Archive`)
 
 # Windows
 **For Testing**
