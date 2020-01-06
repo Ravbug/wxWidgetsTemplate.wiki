@@ -11,7 +11,7 @@
 
 ### Windows
 1. Open `windows.sln`
-2. Right click `application in the solution explorer, and press `Properties` 
+2. Right click `application` in the solution explorer, and press `Properties` 
 ![showing the menu to access project properties](https://i.imgur.com/i9j8Xzv.png)
 3. Change the `Configuration` and `Platform` combo boxes to `All Configurations` and `All Platforms` respectively
 3. Under `Configuration Properties > General`, Find the field titled `Target Name`. Change the value to the new name of your executable.
