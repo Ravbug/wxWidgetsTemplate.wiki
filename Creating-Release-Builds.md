@@ -36,5 +36,9 @@
 3. The x86 build is located inside `Release/`, and the x64 build is located inside `x64/Release`. You should only need to distribute the .exe files.
 
 # Linux
-**For testing and Distribution**
+**For testing**
 1. Run `make clean && make release`. The resulting executable is located in `linux-build/`.
+**Packaging for release**
+The preferred way to generate a release for your users to download is by using [AppImage](https://appimage.org). This template project provides a Make target which will generate an AppImage file out of your code.
+1. Modify [`linux-pkg.sh`](https://github.com/Ravbug/wxWidgetsTemplate/blob/master/linux-pkg.sh) to ensure that all dynamic libraries your app uses get included in the packaged app.
+2. Run `make linux-pkg`. a `.AppImage` file is generated in the root project directory. 
