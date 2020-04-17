@@ -25,6 +25,7 @@ Follow these instructions if you downloaded a fresh copy of the project, or you 
    - g++
    - gtk3 dev
    - make
+   - autoconf
    - If you install a library but the setup still fails, try installing the development version of the package. 
 2. Open a shell window in the template folder root. 
 3. Run `make run`. This will compile the library, the sample, and launch it. The object files and the executable will be located inside `linux-build/` which is created when you compile for the first time. The library files will be located inside `wxWidgets/build/linux`.
