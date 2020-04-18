@@ -22,10 +22,9 @@ Follow these instructions if you downloaded a fresh copy of the project, or you 
 ## Linux
 1. Ensure you have the required dependencies. If you do not have them, the setup will fail (but it will tell you which one you are missing). Commonly missing packages:
    - autoconf
-   - g++
-   - gtk3 dev
+   - g++ (or another C++ compiler like clang++)
+   - gtk3 development package
    - make
-   - autoconf
    - If you install a library but the setup still fails, try installing the development version of the package. 
 2. Open a shell window in the template folder root. 
 3. Run `make run`. This will compile the library, the sample, and launch it. The object files and the executable will be located inside `linux-build/` which is created when you compile for the first time. The library files will be located inside `wxWidgets/build/linux`.
