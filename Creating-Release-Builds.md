@@ -42,5 +42,7 @@
 **Packaging for release**
 
 The preferred way to generate a release for your users to download is by using [AppImage](https://appimage.org). This template project provides a Make target which will generate an AppImage file out of your code.
-1. Modify [`linux-pkg.sh`](https://github.com/Ravbug/wxWidgetsTemplate/blob/master/linux-pkg.sh) to ensure that all dynamic libraries and other dependencies get included in the packaged app.
-2. Run `make linux-pkg`. a `.AppImage` file is generated in the root project directory. It is an executable that is ready to be delivered to your users. 
+1. If you are linking any libraries dynamically, Modify [`linux-pkg.sh`](https://github.com/Ravbug/wxWidgetsTemplate/blob/master/linux-pkg.sh) to ensure that all dynamic libraries and other dependencies get included in the packaged app.
+2. Run `make linux-pkg`. a `.AppImage` file is generated in the `linux-build` project directory. It is an executable that is ready to be delivered to your users. 
+   - To make an AppImage with different flags for wxWidgets, assign them to the WXFLAGS variable: `make linux-pkg WXFLAGS=--with-opengl` or edit the `WXFLAGS` assignment in the makefile. The latter is preferred. 
+   - To make an AppImage with a dynamically linked wxWidgets, simply add `Dynamic=1` to your command: `make linux-pkg Dynamic=1`. This is not compatible with monolithic! If you want to use the monolithic library, you must edit `linux-pkg.sh` to copy the monolithic shared library instead of the separated libraries.
