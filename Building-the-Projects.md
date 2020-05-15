@@ -28,6 +28,8 @@ Follow these instructions if you downloaded a fresh copy of the project, or you 
    - If you install a library but the setup still fails, try installing the development version of the package. 
 2. Open a shell window in the template folder root. 
 3. Run `make run`. This will compile the library, the sample, and launch it. The object files and the executable will be located inside `linux-build/` which is created when you compile for the first time. The library files will be located inside `wxWidgets/build/linux`.
+   - To make a Dynamic build, add `Dynamic=1` to your command: `make run Dynamic=1`
+   - To pass additional wxWidgets compilation arguments, add them as an assignment: `make run WXFLAGS=--with-opengl`, or edit the `WXFLAGS` assignment in the makefile.
 
 Additional Linux setup guide: [https://wiki.wxwidgets.org/Compiling_and_getting_started](https://wiki.wxwidgets.org/Compiling_and_getting_started)
 
