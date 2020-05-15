@@ -36,13 +36,19 @@
 3. The x86 build is located inside `Release/`, and the x64 build is located inside `x64/Release`. You should only need to distribute the .exe files.
 
 # Linux
+
+### Cross-compilation note!
+For best compatibility, compile your release build on the oldest operating system that you support to avoid issues with glibc on other operating systems. For example, I use Ubuntu LTS 18.04 to generate release builds. 
+
 **For testing**
 1. Run `make clean && make release`. The resulting executable is located in `linux-build/`.
 
 **Packaging for release**
 
-The preferred way to generate a release for your users to download is by using [AppImage](https://appimage.org). This template project provides a Make target which will generate an AppImage file out of your code.
+The preferred way to generate a release for your users to download is by using [AppImage](https://appimage.org). This template project provides a Make target which will generate an AppImage file out of your code. AppImageTool will be downloaded automatically for your platform and stored in the temporary build directory.
 1. If you are linking any libraries dynamically, Modify [`linux-pkg.sh`](https://github.com/Ravbug/wxWidgetsTemplate/blob/master/linux-pkg.sh) to ensure that all dynamic libraries and other dependencies get included in the packaged app.
-2. Run `make linux-pkg`. a `.AppImage` file is generated in the `linux-build` project directory. It is an executable that is ready to be delivered to your users. 
+2. Run `make linux-pkg`. A `.AppImage` file is generated in the `linux-build` project directory. It is an executable that is ready to be delivered to your users. 
    - To make an AppImage with different flags for wxWidgets, assign them to the WXFLAGS variable: `make linux-pkg WXFLAGS=--with-opengl` or edit the `WXFLAGS` assignment in the makefile. The latter is preferred. 
    - To make an AppImage with a dynamically linked wxWidgets, simply add `Dynamic=1` to your command: `make linux-pkg Dynamic=1`. This is not compatible with monolithic! If you want to use the monolithic library, you must edit `linux-pkg.sh` to copy the monolithic shared library instead of the separated libraries.
+
+If you do not want to make an AppImage, for example to submit to a package manager, use the `release` target instead. With this target, you must manage any shared libraries manually.
