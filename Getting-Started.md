@@ -16,7 +16,7 @@ Once you have your copy of the repository, delete `README.md`, or update it with
 ## 3) Compile and test the sample app
 Follow the instructions on [Building the projects](https://github.com/Ravbug/wxWidgetsTemplate/wiki/Building-the-Projects) for your platform to confirm that the library and the sample app compiles successfully and correctly. The sample app will look something like this:
 
-![Sample app](https://i.imgur.com/ADwDvRN.png)
+![Sample app](https://user-images.githubusercontent.com/22283943/82507257-a28b8780-9ab6-11ea-8fe5-9fed5b832779.png)
 
 If you get compiler errors or the app does not launch successfully, try a different method of downloading the repository. If all the methods fail, [submit an issue here](https://github.com/Ravbug/wxWidgetsTemplate/issues).
 
